@@ -7,14 +7,14 @@ Player::Player(float x, float y):
 	velocity = { 0.f, 0.f };
 	size = { 8.f, 14.f };		// Player collision box size (y = 14 to fit under 16x16 tiles)
 
-	if (!m_texture.loadFromFile("assets/player/player_d.png"))
+	if (!m_texture.loadFromFile("/home/oliver/OpenGLSandSim/assets/player/player_d.png"))
 	{
 		printf("failed to load player texture\n");
 	}
 
 	m_texture.setSmooth(false);
 
-	loadAnimations("assets/player/player.json");
+	loadAnimations("/home/oliver/OpenGLSandSim/assets/player/player.json");
 
 	// Play default animation
 	m_animationPlayer.play("Idle");

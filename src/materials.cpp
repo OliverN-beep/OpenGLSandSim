@@ -8,8 +8,8 @@ struct DebugInit
 		std::cout << "MATERIALS INITIALISED\n\n";
 	}
 };
-static DebugInit debugInit;
 
+static DebugInit debugInit;
 
 MaterialProperties g_materials[static_cast<int>(MaterialType::COUNT)] =
 {

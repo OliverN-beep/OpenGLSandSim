@@ -10,6 +10,7 @@ find_package(nlohmann_json CONFIG REQUIRED)
 
 file(GLOB_RECURSE SOURCES
     src/*.cpp
+    world/*.cpp
 )
 
 add_executable(OpenGLSandSim ${SOURCES})
